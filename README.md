@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**taufiqjoy-dev/taufiqjoy-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Taufiq Joy — Building things. Learning continuously. Turning ideas into practical solutions. Break things. Learn. Repeat. Nothing to commit">
+</picture>
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Browser extensions, apps and small tools I've made.
+
+<!-- projects:start (written by .github/workflows/update-projects.yml, so edits here are lost) -->
+<!-- projects:end -->
